@@ -1,0 +1,13 @@
+body {
+  background: linear-gradient(135deg,#fffefe 0%,#f7f9ff 100%);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+}
+.nav-brand { font-weight:700; }
+.app-hero {
+  background: linear-gradient(90deg, rgba(99,102,241,0.08), rgba(34,197,94,0.04));
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 1.25rem;
+}
+.shadow-sm { box-shadow: 0 6px 18px rgba(31,41,55,0.06); }
+.table-success { background: rgba(16,185,129,0.06); }
